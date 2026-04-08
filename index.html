@@ -1,0 +1,41 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #display { border: 2px solid black;
+        border-radius: 5px ;
+        height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Arrays en javascript</h1>
+    <div id="display">
+
+    </div>
+    <script>
+        let alineacionRMadrid=
+        [" Benzemá, ", " Mbappe, ", " Butragueño, ", " Raúl, ", " Zidane, ", " Ronaldo "];
+        alineacionRMadrid.push("Di Estefano");//agrega un elemento
+
+        /*alineacionRMadrid.pop();
+        alineacionRMadrid.pop();
+        alineacionRMadrid.unshift("Ronaldo");
+        alineacionRMadrid.shift();
+        alineacionRMadrid.shift();
+        alineacionRMadrid.splice(2,2);
+        alineacionRMadrid.sort(); //ordenar// */
+        alert(alineacionRMadrid.indexOf("Luis Enrique"));
+
+
+        for ( jugador of alineacionRMadrid ){
+            document.getElementById("display").innerHTML = document.
+            getElementById("display").innerHTML + alineacionRMadrid[i] 
+        }
+
+    </script>
+
+</body>
+</html>
